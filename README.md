@@ -17,7 +17,7 @@ To control the brightness of an LED using a Potentiometer and PWM (Pulse Width M
 - Jumper Wires
 
 # Circuit Diagram
-<img width="422" height="747" alt="image" src="https://github.com/user-attachments/assets/c874ec54-42ac-4396-937c-43cffdd957d6" />
+<img width="767" height="511" alt="image" src="https://github.com/user-attachments/assets/1dc3ecc2-6204-47e5-8fa1-0ede7d52db18" />
 
 # Procedure
 
@@ -99,8 +99,8 @@ To control the brightness of an LED using a Potentiometer and PWM (Pulse Width M
     }
 
 # Observation
-<img width="715" height="1600" alt="image" src="https://github.com/user-attachments/assets/5927a7dc-2101-44fe-88a8-3dfd1f639dd7" />
-<img width="715" height="1600" alt="image" src="https://github.com/user-attachments/assets/befc0593-1091-4157-bb99-7892e4cbd31c" />
+<img width="715" height="716" alt="image" src="https://github.com/user-attachments/assets/53c6ad40-a29e-4b8b-9ae9-19d1518c83bd" />
+<img width="715" height="870" alt="image" src="https://github.com/user-attachments/assets/2e358051-fe1e-43eb-bf53-1a7b75f4ca6d" />
 
 
 # Result
